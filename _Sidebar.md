@@ -1,11 +1,15 @@
 # Setup
 [How to get started](https://github.com/StaticFX/DiscordBotBungee/wiki/How-to-get-started)
+
 [Config.yml](https://github.com/StaticFX/DiscordBotBungee/wiki/Config.yml)
+
 [Discord.yml](https://github.com/StaticFX/DiscordBotBungee/wiki/Discord.yml)
+
 [Dynamic groups](https://github.com/StaticFX/DiscordBotBungee/wiki/Dynamic-Groups)
 
 # How it works
 [Quick start guide](https://github.com/StaticFX/DiscordBotBungee/wiki/Quick-start-guide)
+
 [Commands](https://github.com/StaticFX/DiscordBotBungee/wiki/Commands)
 
 # For developers
