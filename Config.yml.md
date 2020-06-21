@@ -2,10 +2,15 @@
 
 This is the page for my config.yml. Its a key value system.
 If you don't know what the types mean, here is a rough explanation. 
-Boolean: True/False
-String: Any kind of text. Starts with " and ends with "
-Number: A number
-Enum: A number of options you can select
+* Boolean: True/False
+* String: Any kind of text. Starts with " and ends with "
+* Number: A number
+* Enum: A number of options you can select
+
+
+
+
+
 
 
 **Storing**
