@@ -13,3 +13,10 @@ To use my plugin, you need to create your own discordbot.
 A good tutorial on how to create a bot is this one: [Tutorial](https://www.howtogeek.com/364225/how-to-make-your-own-discord-bot/)
 
 To fast setup my plugin use this page: [Setup](https://github.com/StaticFX/DiscordBotBungee/wiki/How-to-get-started)
+
+To verify yourself you use !verify [mc name] in a discord channel. Then you will get a ingame notification. Just accept it and you will be verified.
+
+To unlink yourself you can use the ingame command /discord unlink or the discord command !unlink
+To update your roles you can use /discord update or !update
+
+This is the most you need to know for the beginning. If you need more information visit the command page over here: [Commands](https://github.com/StaticFX/DiscordBotBungee/wiki/Commands)
