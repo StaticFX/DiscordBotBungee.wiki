@@ -6,7 +6,7 @@ These are the steps you need to go trough:
 * Stop your proxy
 * Install the plugin 
 * Start your proxy and stop it again
-* Now edit all the files (config.yml/messages.yml and discord.yml) 
+* Now edit all the files (config.yml/messages.yml and discord.yml) [Config.yml](https://github.com/StaticFX/DiscordBotBungee/wiki/Config.yml) [Discord.yml](https://github.com/StaticFX/DiscordBotBungee/wiki/Discord.yml)
 * Start your proxy and execute /setup (the plugin will look if everything works)
 * Stop your proxy and edit the discord.yml file
 * Start your proxy and have fun
