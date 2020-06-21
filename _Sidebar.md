@@ -13,4 +13,4 @@
 [Commands](https://github.com/StaticFX/DiscordBotBungee/wiki/Commands)
 
 # For developers
-[API](https://github.com/StaticFX/DiscordBotBungee/wiki/API-Usage)
+[API Start guide](https://github.com/StaticFX/DiscordBotBungee/wiki/API-Usage)
