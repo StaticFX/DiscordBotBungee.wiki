@@ -22,3 +22,4 @@ The next important file is the **messages.yml** file. There will not be a own Wi
 
 Ok so now let's come to how you can setup the groups.
 The groups can be set in the **discord.yml**
+A detailed explanation can be found here: [Discord.yml](https://github.com/StaticFX/DiscordBotBungee/wiki/Discord.yml)
