@@ -29,10 +29,10 @@ All events are cancelable.
 
 At the moment the plugin has 4 events. 
 
-UserClickedMessageEvent -> This is fired when a player clicks on accept or decline.
-UserUnverifiedEvent -> This is fired when a player unlinks himself
-UserUpdateRolesEvent -> (Not cancelable) This event is fired when a player gets new roles
-UserVerifedEvent -> This is fired when a players gets verified
+* UserClickedMessageEvent -> This is fired when a player clicks on accept or decline.
+* UserUnverifiedEvent -> This is fired when a player unlinks himself
+* UserUpdateRolesEvent -> (Not cancelable) This event is fired when a player gets new roles
+* UserVerifedEvent -> This is fired when a players gets verified
 
 
 
