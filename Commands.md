@@ -1,6 +1,6 @@
 **Commands**
 
-Discord commands:
+# Discord commands:
 
 * !help -> shows a list of all commands
 * !verify [name] -> will link your account. Aliases: !link !sync
