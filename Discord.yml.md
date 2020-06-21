@@ -25,7 +25,6 @@ Premium:
   permission: perm.Premium
   dynamicGroup: false
 ````
-Descriptes
 
 Let's go trough the different values.
 GroupName: This value descriptes the groupname on your discord server. So if your ingamegroup is called premium, and your discordgroup is called donator, put it in the groupName.
