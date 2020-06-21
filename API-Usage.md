@@ -4,6 +4,7 @@
 This API uses an eventbased system. So if something happens, an event will be fired. 
 An list of all event can be found here: [Events](https://github.com/StaticFX/DiscordBotBungee/wiki/Events)
 
+[![](https://jitpack.io/v/StaticFX/DiscordBotBungee.svg)](https://jitpack.io/#StaticFX/DiscordBotBungee)
 
 
 To use my API you need to implement my plugin somehow in your plugin. I recommend maven or gradle.
