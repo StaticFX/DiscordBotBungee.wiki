@@ -1,3 +1,35 @@
 **Config.yml**
-This is the page for my config.yml. Its a key value system
+
+This is the page for my config.yml. Its a key value system.
+
+
+**Storing**
+| Key | Type | Value |
+| :---         |     :---:      |          ---: |
+| UseSQL   | Boolean     | Wether the Plugin should use a Database for storing data or a file    |
+| SQL_USER     | String       | The username for the database      |
+| SQL_PASSWORD     | String       | The password for the database      |
+| SQL_DATABASE     | String       | The databasename for the database      |
+| SQL_HOST    | String       | The host for the database      |
+| SQL_PORT    | String/Number       | The port for the database      |
+| USE_DISCORDSRV     | Boolean | Wether the plugin should also register the user in the discordsrv database      |
+| SRV_USER | String| The username the plugin should use for the discordsrv database |
+| SRV_PASSOWRD | String | The password the plugin should use for the discordsrv database  |
+| SRV_HOST | String| The host the plugin should use for the discordsrv database  |
+| SRV_PORT | String/Number | The port the plugin should use for the discordsrv database  |
+| SRV_DATABASE | String| The databasename the plugin should use for the discordsrv database  |
+
+**Global Settings**
+| Key | Type | Value |
+| :---         |     :---:      |          ---: |
+| Prefix | String | The prefix the plugin should use for ingame messages |
+| Bot-Token | String | The token which is needed for the bot |
+| discordBotActivityType | Enum| Here can be used: listening/playing/streaming/watching this inits what should be displayed in the bots info |
+| streamingLink| String | This is needed if you decide for the activitytype streaming |
+| verifycommand | String | Here you can set what command is needed ingame to manage the plugin  |
+| Bot-Token | String | The token which is needed for the bot |
+| syncNickName | Boolean| Here you can set if the bots should sync the ingamenames with the discord username |
+| useTokens | Boolean| Here you can set if the plugin should use tokens or names for groups (leave false if you don't know what it means |
+| verifyRole | String/Number | Here you can set the role a user will get when he verifies himself |
+| channelID | String/Number | Here you can set the channel the bot should watch for commands |
 
