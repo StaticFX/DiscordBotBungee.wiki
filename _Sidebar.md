@@ -14,3 +14,4 @@
 
 # For developers
 [API Start guide](https://github.com/StaticFX/DiscordBotBungee/wiki/API-Usage)
+[Events](https://github.com/StaticFX/DiscordBotBungee/wiki/Events)
