@@ -42,4 +42,5 @@ If you don't know what the types mean, here is a rough explanation.
 | useTokens | Boolean| Here you can set if the plugin should use tokens or names for groups (leave false if you don't know what it means |
 | verifyRole | String/Number | Here you can set the role a user will get when he verifies himself |
 | channelID | String/Number | Here you can set the channel the bot should watch for commands |
+| forceCleanChannel | Boolean | This will delete messages if they are not a command. |
 
