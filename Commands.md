@@ -17,6 +17,7 @@ I will use /discord for here, but of cause you can use what command you ever set
 
 # Admin commands:
 
+* /setup -> setups the plugin (perm. db.cmd.setup)
 * /db -> list of all admin commands (perm: db.cmd)
 * /db reload -> reload all files (perm: db.cmd.reload)
 * /db info -> gives information about a player (WIP) (perm: db.cmd.info)
