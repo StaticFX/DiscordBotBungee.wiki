@@ -11,6 +11,8 @@
 
 [Dynamic groups](https://github.com/StaticFX/DiscordBotBungee/wiki/Dynamic-Groups)
 
+[Rewardsystem](https://github.com/StaticFX/DiscordBotBungee/wiki/Rewards.yml)
+
 # How it works
 [Quick start guide](https://github.com/StaticFX/DiscordBotBungee/wiki/Quick-start-guide)
 
