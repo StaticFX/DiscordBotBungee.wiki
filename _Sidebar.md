@@ -3,6 +3,7 @@
 
 [Config.yml](https://github.com/StaticFX/DiscordBotBungee/wiki/Config.yml)
 > [Newest Config.yml](https://github.com/StaticFX/DiscordBotBungee/blob/master/src/main/resources/config.yml)
+
 [Discord.yml](https://github.com/StaticFX/DiscordBotBungee/wiki/Discord.yml)
 
 [Messages.yml](https://github.com/StaticFX/DiscordBotBungee/wiki/Messages.yml)
