@@ -1,6 +1,6 @@
 **Events**
 
-The implemented EventAPI is super easy to use. To create an event you only to implement the Listener class. 
+To implemented EventAPI is super easy to use. To create an event you only have to implement the Listener class. 
 
 ``de.staticred.discordbot.api.Listener``
 
