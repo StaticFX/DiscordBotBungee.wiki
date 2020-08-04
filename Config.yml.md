@@ -19,7 +19,7 @@ If you don't know what the types mean, here is a rough explanation.
 | UseSQL   | Boolean     | Whether the Plugin should use a Database for storing data or a file    |
 | SQL_USER     | String       | The username for the database      |
 | SQL_PASSWORD     | String       | The password for the database      |
-| SQL_DATABASE     | String       | The databasename for the database      |
+| SQL_DATABASE     | String       | The database where the tables will be created|
 | SQL_HOST    | String       | The host for the database      |
 | SQL_PORT    | String/Number       | The port for the database      |
 | USE_DISCORDSRV     | Boolean | Whether the plugin should also register the user in the discordsrv database, this requires the bukkit version on the srv server
