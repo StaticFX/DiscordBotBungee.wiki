@@ -7,6 +7,8 @@
 * !unlink -> will unlink your discord account
 * !update -> will update your discord roles
 
+* !info -> (needs permissions) display all the information the plugin knows about a member/player
+
 # Minecraft commands:
 I will use /discord for here, but of cause you can use what command you ever setup
 
