@@ -5,7 +5,7 @@
 
 [Discord.yml](https://github.com/StaticFX/DiscordBotBungee/wiki/Discord.yml)
 
-[MinecraftMessages.yml](https://github.com/StaticFX/DiscordBotBungee/wiki/MinecraftMessages.yml)[(**.yml**)](https://github.com/StaticFX/DiscordBotBungee/blob/master/bungeecord/src/main/resources/MinecraftMessages.yml)
+[MinecraftMessages](https://github.com/StaticFX/DiscordBotBungee/wiki/MinecraftMessages.yml)[(**.yml**)](https://github.com/StaticFX/DiscordBotBungee/blob/master/bungeecord/src/main/resources/MinecraftMessages.yml)
 
 [DiscordMessages.yml](https://github.com/StaticFX/DiscordBotBungee/wiki/Messages.yml)[(**.yml**)](https://github.com/StaticFX/DiscordBotBungee/blob/master/bungeecord/src/main/resources/DiscordMessages.yml)
 
