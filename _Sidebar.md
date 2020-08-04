@@ -1,11 +1,13 @@
 # Setup
 [How to get started](https://github.com/StaticFX/DiscordBotBungee/wiki/How-to-get-started)
 
-[Config](https://github.com/StaticFX/DiscordBotBungee/wiki/Config.yml)[.yml](https://github.com/StaticFX/DiscordBotBungee/blob/master/bungeecord/src/main/resources/config.yml)
+[Config](https://github.com/StaticFX/DiscordBotBungee/wiki/Config.yml)[(**.yml**(https://github.com/StaticFX/DiscordBotBungee/blob/master/bungeecord/src/main/resources/config.yml)
 
 [Discord.yml](https://github.com/StaticFX/DiscordBotBungee/wiki/Discord.yml)
 
-[Messages.yml](https://github.com/StaticFX/DiscordBotBungee/wiki/Messages.yml)
+[MinecraftMessages.yml](https://github.com/StaticFX/DiscordBotBungee/wiki/Messages.yml)[(**.yml**(https://github.com/StaticFX/DiscordBotBungee/blob/master/bungeecord/src/main/resources/MinecraftMessages.yml)
+
+[DiscordMessages.yml](https://github.com/StaticFX/DiscordBotBungee/wiki/Messages.yml)[(**.yml**(https://github.com/StaticFX/DiscordBotBungee/blob/master/bungeecord/src/main/resources/DiscordMessages.yml)
 
 [Dynamic groups](https://github.com/StaticFX/DiscordBotBungee/wiki/Dynamic-Groups)
 
