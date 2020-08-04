@@ -22,13 +22,7 @@ If you don't know what the types mean, here is a rough explanation.
 | SQL_DATABASE     | String       | The databasename for the database      |
 | SQL_HOST    | String       | The host for the database      |
 | SQL_PORT    | String/Number       | The port for the database      |
-| USE_DISCORDSRV     | Boolean | Wether the plugin should also register the user in the discordsrv database      |
-| SRV_USER | String| The username the plugin should use for the discordsrv database |
-| SRV_PASSOWRD | String | The password the plugin should use for the discordsrv database  |
-| SRV_HOST | String| The host the plugin should use for the discordsrv database  |
-| SRV_PORT | String/Number | The port the plugin should use for the discordsrv database  |
-| SRV_DATABASE | String| The databasename the plugin should use for the discordsrv database  |
-
+| USE_DISCORDSRV     | Boolean | Whether the plugin should also register the user in the discordsrv database, this requires the bukkit version on the srv server
 **Global Settings**
 | Key | Type | Value |
 | :---         |     :---:      |          ---: |
@@ -42,5 +36,8 @@ If you don't know what the types mean, here is a rough explanation.
 | useTokens | Boolean| Here you can set if the plugin should use tokens or names for the discord roles (leave false if you don't know what it means |
 | verifyRole | String/Number | Here you can set the role a user will get when he verifies himself |
 | channelID | String/Number | Here you can set the channel the bot should watch for commands |
-| forceCleanChannel | Boolean | This will delete messages if they are not a command. |
+| commandPrefix | String | Whatever should be the prefix of a discord command. |
+| deleteMessages | Number | How many seconds the bot will wait until it deletes a command (-1 for nor delete). |
+| permissedRole | String | The role which should have access to the discord admin commands. |
+
 
