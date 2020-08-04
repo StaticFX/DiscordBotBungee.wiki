@@ -16,7 +16,7 @@ If you don't know what the types mean, here is a rough explanation.
 **Storing**
 | Key | Type | Value |
 | :---         |     :---:      |          ---: |
-| UseSQL   | Boolean     | Wether the Plugin should use a Database for storing data or a file    |
+| UseSQL   | Boolean     | Whether the Plugin should use a Database for storing data or a file    |
 | SQL_USER     | String       | The username for the database      |
 | SQL_PASSWORD     | String       | The password for the database      |
 | SQL_DATABASE     | String       | The databasename for the database      |
