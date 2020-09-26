@@ -38,6 +38,8 @@ If you don't know what the types mean, here is a rough explanation.
 | channelID | String/Number | Here you can set the channel the bot should watch for commands |
 | commandPrefix | String | Whatever should be the prefix of a discord command. |
 | deleteMessages | Number | How many seconds the bot will wait until it deletes a command (-1 for nor delete). |
+| cancelJoinEvent| Boolean| If the plugin should cancel the database process when another plugin cancels the join event. |
+| autoUpdateOnJoin| Boolean| If the bot should update a discordusers roles when he joins the mc server |
 | permissedRole | String | The role which should have access to the discord admin commands. |
 
 
