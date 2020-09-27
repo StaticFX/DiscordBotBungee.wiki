@@ -7,7 +7,9 @@
 
 [MinecraftMessages](https://github.com/StaticFX/DiscordBotBungee/wiki/MinecraftMessages.yml)[(**.yml**)](https://github.com/StaticFX/DiscordBotBungee/blob/master/bungeecord/src/main/resources/MinecraftMessages.yml)
 
-[DiscordMessages.yml](https://github.com/StaticFX/DiscordBotBungee/wiki/DiscordMessages.yml)[(**.yml**)](https://github.com/StaticFX/DiscordBotBungee/blob/master/bungeecord/src/main/resources/DiscordMessages.yml)
+[DiscordMessages](https://github.com/StaticFX/DiscordBotBungee/wiki/DiscordMessages.yml)[(**.yml**)](https://github.com/StaticFX/DiscordBotBungee/blob/master/bungeecord/src/main/resources/DiscordMessages.yml)
+
+[Aliases.yml](https://github.com/StaticFX/DiscordBotBungee/wiki/Aliases.yml)
 
 [Dynamic groups](https://github.com/StaticFX/DiscordBotBungee/wiki/Dynamic-Groups)
 
