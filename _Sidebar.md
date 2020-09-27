@@ -11,6 +11,8 @@
 
 [Aliases.yml](https://github.com/StaticFX/DiscordBotBungee/wiki/Aliases.yml)
 
+[Bukkit extension](https://github.com/StaticFX/DiscordBotBungee/wiki/Bukkit-Extension)
+
 [Dynamic groups](https://github.com/StaticFX/DiscordBotBungee/wiki/Dynamic-Groups)
 
 [Rewardsystem](https://github.com/StaticFX/DiscordBotBungee/wiki/Rewards.yml)
