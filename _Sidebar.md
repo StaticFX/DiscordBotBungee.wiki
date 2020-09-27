@@ -15,6 +15,8 @@
 
 [Rewardsystem](https://github.com/StaticFX/DiscordBotBungee/wiki/Rewards.yml)
 
+[BlockedServers.yml](https://github.com/StaticFX/DiscordBotBungee/wiki/Blockedservers.yml)
+
 # How it works
 [Quick start guide](https://github.com/StaticFX/DiscordBotBungee/wiki/Quick-start-guide)
 
