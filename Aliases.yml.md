@@ -15,4 +15,5 @@ help:
   - "dbverifier"
 #!info
 info:
-  - "information"````
+  - "information"
+````
