@@ -16,9 +16,9 @@ Now let's go trough the configuration files.
 
 
 The first file will be the **config.yml**.
-The most settings should be selfexplaining, the rest can be found here:  [Config.yml](https://github.com/StaticFX/DiscordBotBungee/wiki/Config.yml)
+The most settings should be self-explaining, the rest can be found here:  [Config.yml](https://github.com/StaticFX/DiscordBotBungee/wiki/Config.yml)
 
-The next important file is the **messages.yml** file. There will not be a own Wiki page for that, because its way to long and i also think it's pretty selfexplaining.
+The next important file is the **messages.yml** file. There will not be a own Wiki page for that, because its way to long and i also think it's pretty self-explaining.
 
 Ok so now let's come to how you can setup the groups.
 The groups can be set in the **discord.yml**
