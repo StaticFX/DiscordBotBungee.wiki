@@ -26,3 +26,4 @@ I will use /discord for here, but of cause you can use what command you ever set
 * /db debug -> Turn Debug mode on/off (perm: db.cmd.debug) You need the permission db.debug to see the messages ingame
 * /db unlink -> unlink a player (perm: db.cmd.unlink)
 * /db update -> update a players roles (perm: db.cmd.update)
+* /db version-> info about the current version
